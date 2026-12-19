@@ -1,0 +1,5 @@
+.vscode/
+__pycache__/
+data/processed/
+data/raw_videos/
+data/test_videos/

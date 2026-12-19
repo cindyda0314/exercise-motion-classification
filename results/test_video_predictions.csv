@@ -1,0 +1,13 @@
+video,actual,predicted,frames,sequences,confidence,correct
+c1.npz,cross_knee_to_elbow,cross_knee_to_elbow,170,10,99.99,True
+c2.npz,cross_knee_to_elbow,cross_knee_to_elbow,139,8,99.37,True
+c3.npz,cross_knee_to_elbow,cross_knee_to_elbow,153,9,99.82,True
+j1.npz,jumping_jack,jumping_jack,129,7,98.83,True
+j2.npz,jumping_jack,cross_knee_to_elbow,119,6,83.74,False
+j3.npz,jumping_jack,jumping_jack,136,8,99.26,True
+s1.npz,squat,squat,159,9,100.0,True
+s2.npz,squat,squat_to_press,125,7,87.15,False
+s3.npz,squat,squat,130,7,75.74,True
+p1.npz,squat_to_press,squat_to_press,174,10,99.02,True
+p2.npz,squat_to_press,squat_to_press,150,9,97.46,True
+p3.npz,squat_to_press,squat,157,9,36.01,False

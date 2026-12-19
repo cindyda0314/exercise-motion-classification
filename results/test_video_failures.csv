@@ -1,0 +1,4 @@
+video,actual,predicted,frames,sequences,confidence,correct
+j2.npz,jumping_jack,cross_knee_to_elbow,119,6,83.74,False
+s2.npz,squat,squat_to_press,125,7,87.15,False
+p3.npz,squat_to_press,squat,157,9,36.01,False

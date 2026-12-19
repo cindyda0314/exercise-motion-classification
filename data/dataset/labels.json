@@ -1,0 +1,6 @@
+{
+  "cross_knee_to_elbow": 0,
+  "jumping_jack": 1,
+  "squat": 2,
+  "squat_to_press": 3
+}
